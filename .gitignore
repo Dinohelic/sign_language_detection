@@ -1,15 +1,13 @@
 # Virtual environment
 venv/
 
-# Python cache
-__pycache__/
-*.pyc
+# Dataset
+data/
+*.csv
+
+# Model weights
+model/*.h5
+yolov8n.pt
 
 # OS files
 .DS_Store
-
-# Temporary files
-temp_*.mp3
-
-# YOLO weights (optional)
-yolov8n.pt
