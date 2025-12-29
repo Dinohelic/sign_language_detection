@@ -1,13 +1,14 @@
-# Virtual environment
-venv/
-
-# Dataset
+# Data & models
 data/
+model/
 *.csv
+*.pt
+*.h5
 
-# Model weights
-model/*.h5
-yolov8n.pt
+# Python
+venv/
+__pycache__/
+*.pyc
 
-# OS files
+# OS
 .DS_Store
