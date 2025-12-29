@@ -1,14 +1,15 @@
-# Data & models
-data/
-model/
-*.csv
-*.pt
-*.h5
-
 # Python
-venv/
 __pycache__/
 *.pyc
+venv/
 
-# OS
+# ML models / weights
+*.h5
+*.pt
+
+# Temporary files
+*.mp3
+temp_*.mp3
+
+# OS files
 .DS_Store
