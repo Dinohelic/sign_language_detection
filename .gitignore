@@ -1,15 +1,18 @@
 # Python
 __pycache__/
 *.pyc
+
+# Virtual environment
 venv/
 
-# ML models / weights
-*.h5
+# ML models & weights
 *.pt
+*.h5
 
-# Temporary files
-*.mp3
-temp_*.mp3
+# Datasets
+data/*.csv
+data/raw_images/
+data/videos/
 
-# OS files
+# OS
 .DS_Store
