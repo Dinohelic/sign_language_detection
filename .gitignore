@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Temporary files
+temp_*.mp3
+
+# YOLO weights (optional)
+yolov8n.pt
